@@ -1,0 +1,10 @@
+{
+  "name": "JARVIS",
+  "short_name": "JARVIS",
+  "description": "Samostatný osobní AI asistent",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07090f",
+  "theme_color": "#07090f",
+  "icons": []
+}
